@@ -1,7 +1,7 @@
 const HandleGemini = async (prompt) => {
     const { GoogleGenerativeAI } = require("@google/generative-ai");
 
-    const apiKey = '***REMOVED***'; // Replace with your actual API key
+    const apiKey = process.env.GEMINI_API_KEY; // Replace with your actual API key
     const genAI = new GoogleGenerativeAI(apiKey);
 
     const model = genAI.getGenerativeModel({
