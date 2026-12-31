@@ -12,7 +12,7 @@
     "seed": "node scripts/seedData.js"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=20.19"
   },
   "author": "",
   "license": "MIT",
@@ -22,7 +22,7 @@
     "express": "^5.3.0",
     "express-rate-limit": "^8.7.6",
     "helmet": "^9.0.0",
-    "mongoose": "^7.6.3",
+    "mongoose": "^9.14.2",
     "zod": "^4.6.7"
   },
   "devDependencies": {

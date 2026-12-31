@@ -25,7 +25,7 @@ const saveSubmission = async (personalData, answers, ip) => {
         ip,
       },
     },
-    { upsert: true, new: true, runValidators: true, setDefaultsOnInsert: true }
+    { upsert: true, returnDocument: "after", runValidators: true, setDefaultsOnInsert: true }
   );
 
   // customerId is set last so request data can never override it
