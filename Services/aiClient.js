@@ -9,7 +9,7 @@ const GATEWAY_URL = "https://ai-gateway.vercel.sh/v1/chat/completions";
 const parseJson = (text) =>
   JSON.parse(text.trim().replace(/^```(?:json)?\s*|\s*```$/g, ""));
 
-const generateJson = async (prompt) => {
+const generateJson = async (prompt, { temperature = 1, maxTokens = 8192 } = {}) => {
   if (!config.aiGatewayApiKey) {
     throw new HttpError(503, "AI_NOT_CONFIGURED", "AI service is not configured");
   }
@@ -25,9 +25,9 @@ const generateJson = async (prompt) => {
       body: JSON.stringify({
         model: config.aiModel,
         messages: [{ role: "user", content: prompt }],
-        temperature: 1,
+        temperature,
         top_p: 0.95,
-        max_tokens: 8192,
+        max_tokens: maxTokens,
         response_format: { type: "json_object" },
       }),
       signal: AbortSignal.timeout(config.aiTimeoutMs),

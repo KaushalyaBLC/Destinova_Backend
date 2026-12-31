@@ -8,8 +8,8 @@
     "dev": "nodemon index.js",
     "test": "node --test",
     "lint": "eslint .",
-    "seed:cluster": "node scripts/seedCluster.js",
-    "check:db": "node scripts/checkDB.js"
+    "check:db": "node scripts/checkDB.js",
+    "seed": "node scripts/seedData.js"
   },
   "engines": {
     "node": ">=20"

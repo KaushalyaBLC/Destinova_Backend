@@ -1,0 +1,1264 @@
+[
+  {
+    "industry": "agriculture",
+    "industry_name": "Agriculture & Plantation",
+    "overview": {
+      "description": "The Agriculture & Plantation industry in Sri Lanka encompasses traditional cultivation of staple crops like rice, and major export crops such as tea, rubber, and coconut. It also includes modern sectors like horticulture, floriculture, aquaculture, and livestock farming, contributing significantly to food security and rural livelihoods.",
+      "importance": "This industry is a cornerstone of the Sri Lankan economy, contributing substantially to the Gross Domestic Product (GDP), export earnings, and providing employment for a significant portion of the workforce. It ensures national food security and supports numerous allied industries through its supply chains."
+    },
+    "conclusion": {
+      "summary": "The Agriculture & Plantation industry offers diverse career opportunities, blending traditional practices with modern technology and sustainable approaches. While facing challenges, its ongoing modernization and focus on value addition present a promising future for dedicated and innovative professionals."
+    },
+    "career_clusters": [
+      {
+        "cluster_name": "Plantation Estate Management",
+        "description": "This cluster involves the comprehensive management and operational oversight of large-scale agricultural estates, primarily focusing on tea, rubber, and coconut. Professionals ensure efficient cultivation, harvesting, processing, and labor management to meet production targets and quality standards.",
+        "key_skills": [
+          "Leadership",
+          "Resource Management",
+          "Problem-Solving",
+          "Agronomic Knowledge",
+          "Financial Acumen"
+        ],
+        "career_paths": [
+          "Assistant Estate Manager",
+          "Estate Superintendent",
+          "Regional Plantation Director",
+          "Field Officer"
+        ]
+      },
+      {
+        "cluster_name": "Agronomy & Crop Science",
+        "description": "Focusing on the science and technology of producing and using plants for food, fuel, fiber, and land reclamation, this cluster involves research, development, and application of best practices in crop cultivation. Professionals work to improve crop yield, quality, and sustainability through scientific methods.",
+        "key_skills": [
+          "Scientific Research",
+          "Data Analysis",
+          "Experimental Design",
+          "Plant Pathology",
+          "Soil Science"
+        ],
+        "career_paths": [
+          "Agronomist",
+          "Crop Scientist",
+          "Research Officer",
+          "Extension Officer",
+          "Plant Breeder"
+        ]
+      },
+      {
+        "cluster_name": "Agri-Business & Marketing",
+        "description": "This cluster covers the commercial aspects of agriculture, including the supply chain, processing, marketing, and distribution of agricultural products. Professionals in this field focus on market analysis, sales strategies, value addition, and ensuring profitability for agricultural enterprises.",
+        "key_skills": [
+          "Market Analysis",
+          "Business Development",
+          "Sales & Negotiation",
+          "Supply Chain Management",
+          "Financial Planning"
+        ],
+        "career_paths": [
+          "Agri-Business Manager",
+          "Marketing Executive",
+          "Supply Chain Analyst",
+          "Product Development Manager",
+          "Agricultural Economist"
+        ]
+      },
+      {
+        "cluster_name": "Agricultural Engineering Technology",
+        "description": "This field applies engineering principles to the design, development, and improvement of agricultural machinery, structures, and processes. It includes irrigation systems, farm mechanization, post-harvest technology, and renewable energy solutions for agricultural operations.",
+        "key_skills": [
+          "Engineering Design",
+          "System Analysis",
+          "CAD Software",
+          "Project Management",
+          "Hydraulics"
+        ],
+        "career_paths": [
+          "Agricultural Engineer",
+          "Irrigation Engineer",
+          "Farm Mechanization Specialist",
+          "Bio-Systems Engineer",
+          "Processing Engineer"
+        ]
+      },
+      {
+        "cluster_name": "Food Science & Quality",
+        "description": "This cluster focuses on the scientific study of food, including its composition, processing, preservation, and safety. Professionals ensure food quality, develop new food products, and implement safety standards from farm to fork, often working in processing plants and research facilities.",
+        "key_skills": [
+          "Food Chemistry",
+          "Microbiology",
+          "Quality Control",
+          "Product Development",
+          "Food Safety Regulations"
+        ],
+        "career_paths": [
+          "Food Technologist",
+          "Quality Assurance Officer",
+          "Food Safety Auditor",
+          "Product Development Scientist",
+          "Nutritionist"
+        ]
+      }
+    ],
+    "industry_trends": [
+      {
+        "topic": "Precision Agriculture & Smart Farming",
+        "description": "Adoption of technologies like IoT, drones, and data analytics for optimized resource use, improved yields, and reduced environmental impact. This trend is gaining traction in larger estates and progressive farms."
+      },
+      {
+        "topic": "Sustainable & Organic Farming",
+        "description": "Increasing demand for sustainably produced and organic agricultural products, driving shifts towards eco-friendly cultivation methods, reduced chemical use, and biodiversity conservation. Sri Lanka is actively promoting organic agriculture."
+      },
+      {
+        "topic": "Value Addition & Diversification",
+        "description": "Focus on processing raw agricultural produce into higher-value products to increase revenue and market competitiveness. This includes developing new food products, beverages, and industrial raw materials from traditional crops."
+      },
+      {
+        "topic": "Climate Change Adaptation",
+        "description": "Development and implementation of resilient farming practices, drought-resistant crop varieties, and improved water management systems to mitigate the impacts of changing weather patterns on agriculture."
+      },
+      {
+        "topic": "Technological Integration",
+        "description": "Greater integration of advanced machinery, automation, and digital platforms across the entire agricultural value chain, from planting and harvesting to processing and distribution."
+      }
+    ],
+    "challenges": [
+      {
+        "topic": "Climate Change Impacts",
+        "description": "Unpredictable weather patterns, droughts, and floods significantly impact crop yields and agricultural productivity, posing a major threat to food security and farmer livelihoods."
+      },
+      {
+        "topic": "Labor Shortages & Aging Workforce",
+        "description": "A declining interest among youth in traditional agricultural labor, coupled with an aging workforce, leads to labor shortages and increased production costs, particularly in the plantation sector."
+      },
+      {
+        "topic": "Market Volatility & Price Fluctuations",
+        "description": "Farmers often face unstable market prices for their produce, influenced by global demand, supply gluts, and import policies, making income generation unpredictable."
+      },
+      {
+        "topic": "Access to Modern Technology & Finance",
+        "description": "Limited access to advanced agricultural technologies, quality inputs, and affordable credit hinders modernization and productivity improvements for many small and medium-scale farmers."
+      }
+    ],
+    "major_employers": [
+      "Hayleys Plantations (Talawakelle Tea Estates PLC, Horana Plantations PLC)",
+      "Sunshine Holdings PLC (Watawala Plantations PLC)",
+      "LOLC Holdings PLC (Browns Plantations PLC)",
+      "Bogawantalawa Tea Estates PLC",
+      "Kelani Valley Plantations PLC",
+      "National Livestock Development Board (NLDB)",
+      "Mahaweli Authority of Sri Lanka",
+      "Ministry of Agriculture"
+    ],
+    "salary_expectations": [
+      {
+        "role": "Entry-level Agronomist / Research Assistant",
+        "salary_range": "LKR 45,000 - 75,000 per month"
+      },
+      {
+        "role": "Assistant Estate Manager / Field Officer",
+        "salary_range": "LKR 60,000 - 100,000 per month"
+      },
+      {
+        "role": "Junior Agricultural Engineer / Bio-Systems Engineer",
+        "salary_range": "LKR 55,000 - 90,000 per month"
+      },
+      {
+        "role": "Entry-level Food Technologist / Quality Assurance Officer",
+        "salary_range": "LKR 50,000 - 85,000 per month"
+      },
+      {
+        "role": "Agri-Business Development Officer",
+        "salary_range": "LKR 50,000 - 95,000 per month"
+      }
+    ],
+    "work_environment": [
+      {
+        "title": "Field-based & Outdoor",
+        "description": "Many roles involve significant time outdoors, in farms, plantations, or rural areas, requiring physical stamina and adaptability to various weather conditions. This is common for estate managers, agronomists, and extension officers."
+      },
+      {
+        "title": "Laboratory & Research Facilities",
+        "description": "Scientific roles often involve working in controlled laboratory environments for research, quality control, product development, and soil/plant analysis. This includes roles in food science and crop research."
+      },
+      {
+        "title": "Office & Corporate Settings",
+        "description": "Agri-business, marketing, supply chain management, and administrative roles are typically office-based, involving strategic planning, data analysis, and stakeholder coordination. These are often in urban or regional centers."
+      },
+      {
+        "title": "Processing Plants & Factories",
+        "description": "Food technologists and quality assurance professionals frequently work in manufacturing facilities where agricultural produce is processed, packaged, and prepared for market, ensuring hygiene and safety standards."
+      }
+    ],
+    "industry_regulations_and_policies": [
+      {
+        "title": "Ministry of Agriculture",
+        "description": "The primary government body responsible for formulating and implementing national agricultural policies, promoting food security, and supporting farmer welfare and development programs."
+      },
+      {
+        "title": "Ministry of Plantation Industries",
+        "description": "Oversees the development, regulation, and promotion of Sri Lanka's key plantation crops, including tea, rubber, and coconut, and manages related research institutes and boards."
+      },
+      {
+        "title": "Agrarian Services Act No. 58 of 1979 (and amendments)",
+        "description": "This act governs land tenure, irrigation, and agricultural practices, providing a legal framework for farmers' rights, land use, and the provision of agrarian services across the island."
+      },
+      {
+        "title": "Sri Lanka Tea Board, Rubber Research Institute, Coconut Research Institute",
+        "description": "These statutory bodies are responsible for research, development, quality control, and promotion of their respective plantation crops, ensuring industry standards and global competitiveness."
+      }
+    ]
+  },
+  {
+    "industry": "apparel",
+    "industry_name": "Apparel & Textiles",
+    "overview": {
+      "description": "The Apparel & Textiles industry in Sri Lanka encompasses the design, manufacturing, and export of a wide range of clothing, fabrics, and related accessories. It involves processes from raw material sourcing and fabric production to garment construction, finishing, and global distribution.",
+      "importance": "This industry is a cornerstone of the Sri Lankan economy, being the country's largest industrial export earner and a significant contributor to the Gross Domestic Product (GDP). It provides direct and indirect employment to a substantial portion of the workforce, particularly women, driving economic growth and rural development."
+    },
+    "conclusion": {
+      "summary": "The Apparel & Textiles industry offers diverse and rewarding career paths for students interested in design, technology, management, and sustainability. With continuous innovation and a strong global reputation, it remains a vital and evolving sector for future professionals in Sri Lanka."
+    },
+    "career_clusters": [
+      {
+        "cluster_name": "Product Design & Development",
+        "description": "This cluster focuses on conceptualizing new apparel lines, creating designs, developing patterns, and producing samples. It involves understanding fashion trends, material properties, and manufacturing feasibility.",
+        "key_skills": [
+          "Creativity",
+          "Pattern Making",
+          "CAD Software",
+          "Textile Knowledge",
+          "Trend Forecasting"
+        ],
+        "career_paths": [
+          "Fashion Designer",
+          "Pattern Maker",
+          "Product Developer",
+          "Textile Designer",
+          "Sample Coordinator"
+        ]
+      },
+      {
+        "cluster_name": "Manufacturing & Operations",
+        "description": "This area covers the entire production process within factories, including cutting, sewing, finishing, and packaging. It emphasizes efficiency, quality control, and adherence to production schedules.",
+        "key_skills": [
+          "Industrial Engineering",
+          "Quality Control",
+          "Production Planning",
+          "Lean Manufacturing",
+          "Team Leadership"
+        ],
+        "career_paths": [
+          "Production Executive",
+          "Industrial Engineer",
+          "Quality Assurance Manager",
+          "Factory Manager",
+          "Line Supervisor"
+        ]
+      },
+      {
+        "cluster_name": "Supply Chain Management",
+        "description": "This cluster manages the flow of materials and products from sourcing raw materials to delivering finished goods to customers. It involves logistics, procurement, inventory management, and supplier relations.",
+        "key_skills": [
+          "Logistics Management",
+          "Negotiation",
+          "Inventory Control",
+          "Supplier Management",
+          "Data Analysis"
+        ],
+        "career_paths": [
+          "Supply Chain Executive",
+          "Sourcing Manager",
+          "Logistics Coordinator",
+          "Procurement Officer",
+          "Materials Planner"
+        ]
+      },
+      {
+        "cluster_name": "Merchandising & Marketing",
+        "description": "This area bridges the gap between design, production, and sales, focusing on product presentation, pricing, and promotion. It involves understanding market demands, client communication, and brand building.",
+        "key_skills": [
+          "Client Communication",
+          "Market Research",
+          "Negotiation",
+          "Brand Management",
+          "Sales Strategy"
+        ],
+        "career_paths": [
+          "Merchandiser",
+          "Marketing Executive",
+          "Brand Manager",
+          "Sales Manager",
+          "Retail Manager"
+        ]
+      },
+      {
+        "cluster_name": "Sustainability & Compliance",
+        "description": "This cluster focuses on ensuring ethical production practices, environmental responsibility, and adherence to international labor and environmental standards. It involves auditing, policy development, and impact assessment.",
+        "key_skills": [
+          "Environmental Science",
+          "Ethical Sourcing",
+          "Regulatory Knowledge",
+          "Auditing",
+          "CSR Reporting"
+        ],
+        "career_paths": [
+          "Sustainability Officer",
+          "Compliance Manager",
+          "Environmental Health & Safety Executive",
+          "Social Compliance Auditor",
+          "CSR Specialist"
+        ]
+      }
+    ],
+    "industry_trends": [
+      {
+        "topic": "Automation and Technology Adoption",
+        "description": "Sri Lankan apparel manufacturers are increasingly investing in automation, robotics, and advanced machinery to enhance efficiency, reduce labor dependency, and improve product quality. This trend creates demand for engineers and technicians skilled in operating and maintaining modern equipment."
+      },
+      {
+        "topic": "Sustainability and Ethical Production",
+        "description": "There is a growing global demand for ethically sourced and environmentally friendly apparel, pushing Sri Lankan companies to adopt sustainable practices, use eco-friendly materials, and ensure fair labor conditions. This focus opens careers in sustainability management and compliance."
+      },
+      {
+        "topic": "Diversification into Technical Textiles",
+        "description": "Beyond traditional garments, the industry is exploring technical textiles for industrial, medical, and protective applications, offering higher value-added products. This diversification requires specialized knowledge in material science and product development."
+      },
+      {
+        "topic": "Digitalization and E-commerce",
+        "description": "The shift towards digital platforms for design, supply chain management, and direct-to-consumer sales is transforming the industry. Skills in digital marketing, e-commerce management, and data analytics are becoming increasingly crucial."
+      },
+      {
+        "topic": "Focus on Speed and Agility",
+        "description": "Global fashion cycles demand faster turnaround times from design to delivery, pushing companies to optimize their supply chains and manufacturing processes for greater agility. This trend emphasizes efficient production planning and quick response capabilities."
+      }
+    ],
+    "challenges": [
+      {
+        "topic": "Global Competition",
+        "description": "The industry faces intense competition from lower-cost manufacturing countries, requiring continuous innovation, efficiency improvements, and a focus on niche markets or high-value products to maintain competitiveness."
+      },
+      {
+        "topic": "Labor Shortages and Skills Gap",
+        "description": "Attracting and retaining skilled labor, particularly at the factory floor level and for specialized technical roles, remains a significant challenge. Addressing this requires investment in training and attractive working conditions."
+      },
+      {
+        "topic": "Economic Instability and Input Costs",
+        "description": "Fluctuations in global raw material prices, energy costs, and exchange rates, coupled with local economic challenges, impact profitability and operational stability. Companies must manage these external factors effectively."
+      },
+      {
+        "topic": "Environmental Compliance and Regulations",
+        "description": "Meeting increasingly stringent international environmental regulations and consumer demands for sustainable production requires significant investment in eco-friendly technologies and processes, which can be costly."
+      }
+    ],
+    "major_employers": [
+      "MAS Holdings",
+      "Brandix",
+      "Hirdaramani Group",
+      "Hayleys Fabric PLC",
+      "Star Garments Group",
+      "Omega Line (Calzedonia Group)",
+      "Bodyline (Pvt) Ltd",
+      "Linea Aqua (Pvt) Ltd"
+    ],
+    "salary_expectations": [
+      {
+        "role": "Entry-level Production Assistant",
+        "salary_range": "LKR 30,000 - 50,000 per month"
+      },
+      {
+        "role": "Junior Merchandiser",
+        "salary_range": "LKR 40,000 - 70,000 per month"
+      },
+      {
+        "role": "Entry-level Fashion Designer",
+        "salary_range": "LKR 35,000 - 65,000 per month"
+      },
+      {
+        "role": "Quality Assurance Executive",
+        "salary_range": "LKR 35,000 - 60,000 per month"
+      },
+      {
+        "role": "Entry-level Industrial Engineer",
+        "salary_range": "LKR 45,000 - 75,000 per month"
+      }
+    ],
+    "work_environment": [
+      {
+        "title": "Factory Floor",
+        "description": "Often a dynamic and fast-paced environment with machinery, requiring adherence to safety protocols and teamwork. Roles here include production, quality control, and industrial engineering."
+      },
+      {
+        "title": "Office and Design Studio",
+        "description": "A collaborative and creative space for roles in design, merchandising, marketing, and corporate management. It often involves computer-aided design, client meetings, and strategic planning."
+      },
+      {
+        "title": "International Exposure",
+        "description": "Many roles involve interaction with international clients, suppliers, and travel for trade shows or factory visits. This offers exposure to global business practices and diverse cultures."
+      },
+      {
+        "title": "Dynamic and Fast-Paced",
+        "description": "The industry is characterized by constantly evolving fashion trends and tight production deadlines, demanding adaptability, quick problem-solving, and efficient time management from its professionals."
+      }
+    ],
+    "industry_regulations_and_policies": [
+      {
+        "title": "Board of Investment (BOI) of Sri Lanka",
+        "description": "The BOI offers incentives and facilitates foreign and local investment in the apparel sector, promoting export-oriented manufacturing and job creation."
+      },
+      {
+        "title": "Ministry of Industries",
+        "description": "This ministry is responsible for formulating and implementing policies related to industrial development, including the apparel and textile sector, aiming to enhance its competitiveness and sustainability."
+      },
+      {
+        "title": "Garments without Guilt Initiative",
+        "description": "A well-known industry-led initiative promoting ethical manufacturing, environmental compliance, and fair labor practices within Sri Lanka's apparel sector, enhancing its global reputation."
+      },
+      {
+        "title": "Labour Law (Sri Lanka)",
+        "description": "All apparel manufacturers must adhere to the comprehensive labor laws of Sri Lanka, covering aspects such as working hours, wages, employee benefits, and workplace safety, enforced by the Department of Labour."
+      }
+    ]
+  },
+  {
+    "industry": "tourism",
+    "industry_name": "Tourism & Hospitality",
+    "overview": {
+      "description": "The Tourism & Hospitality industry in Sri Lanka encompasses a wide range of services including accommodation (hotels, resorts, guesthouses), food and beverage services, tour operations, travel agencies, event management, and related transport and entertainment sectors. It caters to both international and domestic visitors, offering diverse experiences from cultural heritage to pristine beaches and wildlife.",
+      "importance": "This industry is a vital pillar of the Sri Lankan economy, significantly contributing to the Gross Domestic Product (GDP), foreign exchange earnings, and employment generation across various skill levels. It supports numerous ancillary industries and promotes cultural exchange, making it a key driver for national development."
+    },
+    "conclusion": {
+      "summary": "The Tourism & Hospitality industry in Sri Lanka offers dynamic and rewarding career opportunities for dedicated individuals. While it presents unique challenges, its potential for growth, global exposure, and direct impact on the national economy makes it an attractive and impactful career choice for future professionals."
+    },
+    "career_clusters": [
+      {
+        "cluster_name": "Hotel Operations Management",
+        "description": "This cluster focuses on the day-to-day running and strategic management of accommodation establishments, ensuring guest satisfaction and operational efficiency. It involves various departments from front office to housekeeping and general administration.",
+        "key_skills": [
+          "Customer Service",
+          "Leadership",
+          "Problem-Solving",
+          "Communication",
+          "Organizational Skills"
+        ],
+        "career_paths": [
+          "Front Office Manager",
+          "Housekeeping Manager",
+          "Rooms Division Manager",
+          "Hotel General Manager",
+          "Resort Manager"
+        ]
+      },
+      {
+        "cluster_name": "Food & Beverage Services",
+        "description": "This area covers all aspects of food preparation, service, and management within hotels, restaurants, cafes, and catering businesses. It involves culinary arts, menu planning, and ensuring high standards of hygiene and guest dining experiences.",
+        "key_skills": [
+          "Culinary Skills",
+          "Hygiene Standards",
+          "Teamwork",
+          "Creativity",
+          "Customer Interaction"
+        ],
+        "career_paths": [
+          "Chef",
+          "Sous Chef",
+          "Restaurant Manager",
+          "Bar Manager",
+          "F&B Director",
+          "Catering Manager"
+        ]
+      },
+      {
+        "cluster_name": "Tour Guiding Operations",
+        "description": "This cluster involves planning, organizing, and executing tours, providing expert guidance to visitors, and ensuring a memorable travel experience. It requires in-depth knowledge of Sri Lankan history, culture, and natural attractions.",
+        "key_skills": [
+          "Communication",
+          "Storytelling",
+          "Local Knowledge",
+          "Interpersonal Skills",
+          "Crisis Management"
+        ],
+        "career_paths": [
+          "National Tourist Guide Lecturer",
+          "Chauffeur Tourist Guide",
+          "Tour Coordinator",
+          "Operations Manager (Tour Company)",
+          "Excursion Manager"
+        ]
+      },
+      {
+        "cluster_name": "Event Management MICE",
+        "description": "This segment focuses on planning, coordinating, and executing various events, conferences, incentives, and exhibitions for corporate and leisure clients. It involves meticulous organization and strong vendor management.",
+        "key_skills": [
+          "Project Management",
+          "Negotiation",
+          "Attention to Detail",
+          "Creativity",
+          "Vendor Management"
+        ],
+        "career_paths": [
+          "Event Coordinator",
+          "Conference Manager",
+          "MICE Sales Executive",
+          "Banqueting Manager",
+          "Wedding Planner"
+        ]
+      },
+      {
+        "cluster_name": "Travel Agency Sales",
+        "description": "This cluster involves assisting clients with travel planning, booking flights, accommodation, and tour packages, and promoting various travel destinations and services. It requires strong sales and customer service abilities.",
+        "key_skills": [
+          "Sales & Marketing",
+          "Communication",
+          "Destination Knowledge",
+          "IT Proficiency",
+          "Customer Relationship Management"
+        ],
+        "career_paths": [
+          "Travel Consultant",
+          "Ticketing Agent",
+          "Sales Executive (Travel)",
+          "Reservations Manager",
+          "Online Travel Agent Specialist"
+        ]
+      }
+    ],
+    "industry_trends": [
+      {
+        "topic": "Sustainable Tourism Practices",
+        "description": "Growing emphasis on environmentally friendly operations, community engagement, and cultural preservation to minimize negative impacts and ensure long-term viability of tourism."
+      },
+      {
+        "topic": "Digitalization & Online Platforms",
+        "description": "Increased reliance on online travel agencies (OTAs), social media marketing, and digital booking systems for reaching customers and managing operations efficiently."
+      },
+      {
+        "topic": "Experiential & Niche Tourism",
+        "description": "A shift towards offering unique, immersive experiences such as adventure tourism, wellness retreats, culinary tours, and community-based tourism, moving beyond traditional sightseeing."
+      },
+      {
+        "topic": "Wellness & Ayurveda Tourism",
+        "description": "Sri Lanka is increasingly positioned as a destination for health and wellness, with a focus on traditional Ayurvedic treatments, yoga, and holistic well-being experiences."
+      },
+      {
+        "topic": "Domestic Tourism Growth",
+        "description": "Increased focus and promotion of local travel, encouraging Sri Lankans to explore their own country, which provides resilience during international travel disruptions."
+      }
+    ],
+    "challenges": [
+      {
+        "topic": "Economic Instability & Geopolitical Factors",
+        "description": "The industry is highly susceptible to global economic downturns, local political instability, and international travel advisories, impacting visitor arrivals and investor confidence."
+      },
+      {
+        "topic": "Skilled Labor Shortage",
+        "description": "A persistent challenge in attracting and retaining adequately trained staff across various roles, particularly in specialized areas and at management levels."
+      },
+      {
+        "topic": "Infrastructure Development",
+        "description": "While improving, certain regions still require better road networks, public transport, and utility services to support growing tourist numbers and diversify offerings."
+      },
+      {
+        "topic": "Environmental Sustainability",
+        "description": "Balancing tourism growth with the need to protect Sri Lanka's fragile ecosystems and cultural heritage from over-tourism and unsustainable practices."
+      }
+    ],
+    "major_employers": [
+      "Cinnamon Hotels & Resorts",
+      "Jetwing Hotels",
+      "Heritance Hotels & Resorts (Aitken Spence Hotels)",
+      "Resplendent Ceylon",
+      "Shangri-La Hotel, Colombo",
+      "Hilton Colombo",
+      "Walkers Tours",
+      "SriLankan Airlines"
+    ],
+    "salary_expectations": [
+      {
+        "role": "Entry-level Hotel Staff (e.g., Front Office Assistant, Waiter)",
+        "salary_range": "LKR 30,000 - 50,000 per month"
+      },
+      {
+        "role": "Mid-level Hotel Staff (e.g., Assistant Manager, Head Chef)",
+        "salary_range": "LKR 60,000 - 120,000 per month"
+      },
+      {
+        "role": "National Tourist Guide Lecturer",
+        "salary_range": "LKR 50,000 - 150,000 per month"
+      },
+      {
+        "role": "Travel Consultant / Agent",
+        "salary_range": "LKR 40,000 - 80,000 per month"
+      },
+      {
+        "role": "Hotel General Manager (Senior)",
+        "salary_range": "LKR 250,000 - 800,000+ per month"
+      }
+    ],
+    "work_environment": [
+      {
+        "title": "Dynamic & Fast-Paced",
+        "description": "The industry often involves a high-energy environment with varied tasks and constant interaction, requiring adaptability and quick thinking."
+      },
+      {
+        "title": "Customer-Centric",
+        "description": "A primary focus on guest satisfaction, requiring excellent interpersonal skills, patience, and a service-oriented mindset."
+      },
+      {
+        "title": "Shift-Based Work",
+        "description": "Many roles operate on a shift system, including evenings, weekends, and public holidays, to ensure continuous service delivery."
+      },
+      {
+        "title": "Diverse & Multicultural",
+        "description": "Opportunities to interact with people from various backgrounds, both colleagues and guests, fostering a rich and inclusive workplace culture."
+      }
+    ],
+    "industry_regulations_and_policies": [
+      {
+        "title": "Sri Lanka Tourism Development Authority (SLTDA)",
+        "description": "The primary government body responsible for tourism planning, policy formulation, regulation, and development, including licensing and grading of tourism establishments."
+      },
+      {
+        "title": "Tourist Hotels Association of Sri Lanka (THASL)",
+        "description": "The apex body representing the hotel industry in Sri Lanka, advocating for its members and promoting best practices and industry standards."
+      },
+      {
+        "title": "Tourism Act No. 38 of 2005",
+        "description": "The foundational legislation that established the current institutional framework for tourism development and regulation in Sri Lanka."
+      },
+      {
+        "title": "Sri Lanka Institute of Tourism & Hotel Management (SLITHM)",
+        "description": "The national hospitality and tourism education provider, offering vocational training and professional development programs to enhance industry skills."
+      }
+    ]
+  },
+  {
+    "industry": "it",
+    "industry_name": "IT & BPM",
+    "overview": {
+      "description": "The IT & BPM industry in Sri Lanka encompasses software development, IT services, business process outsourcing (BPO), and knowledge process outsourcing (KPO), serving both local and international clients. It involves creating, implementing, and managing technology solutions and business operations across various sectors.",
+      "importance": "This industry is a significant contributor to Sri Lanka's export earnings and GDP, providing substantial employment opportunities for skilled professionals. It plays a crucial role in driving digital transformation and attracting foreign investment."
+    },
+    "conclusion": {
+      "summary": "The IT & BPM industry offers a dynamic and rewarding career path for Sri Lankan students, characterized by continuous learning, innovation, and global opportunities. Strong foundational skills and adaptability are key to success in this rapidly evolving sector."
+    },
+    "career_clusters": [
+      {
+        "cluster_name": "Software Development & Engineering",
+        "description": "Focuses on designing, coding, testing, and maintaining software applications, systems, and platforms across various programming languages and technologies. This cluster is at the core of creating digital products and services.",
+        "key_skills": [
+          "Programming Languages (Java, Python, C#)",
+          "Data Structures & Algorithms",
+          "Web Development Frameworks",
+          "Version Control (Git)",
+          "Problem Solving"
+        ],
+        "career_paths": [
+          "Software Engineer",
+          "Full Stack Developer",
+          "Mobile App Developer",
+          "DevOps Engineer",
+          "Solutions Architect"
+        ]
+      },
+      {
+        "cluster_name": "Data Science & Analytics",
+        "description": "Involves collecting, processing, analyzing, and interpreting large datasets to extract valuable insights, predict trends, and support data-driven decision-making for businesses. It spans from basic reporting to advanced machine learning.",
+        "key_skills": [
+          "Statistical Analysis",
+          "Machine Learning",
+          "Data Visualization",
+          "SQL",
+          "Python/R for Data Science"
+        ],
+        "career_paths": [
+          "Data Analyst",
+          "Data Scientist",
+          "Business Intelligence Developer",
+          "Machine Learning Engineer",
+          "Big Data Engineer"
+        ]
+      },
+      {
+        "cluster_name": "Cybersecurity & Network",
+        "description": "Dedicated to protecting computer systems, networks, and data from digital threats, unauthorized access, and cyberattacks, while also managing and maintaining robust IT infrastructure. This ensures the integrity and availability of information.",
+        "key_skills": [
+          "Network Security",
+          "Ethical Hacking",
+          "Incident Response",
+          "Cloud Security",
+          "System Administration"
+        ],
+        "career_paths": [
+          "Cybersecurity Analyst",
+          "Network Engineer",
+          "Security Consultant",
+          "IT Auditor",
+          "Cloud Security Engineer"
+        ]
+      },
+      {
+        "cluster_name": "Business Process Management",
+        "description": "Concentrates on optimizing and managing business operations and services for clients, often involving customer support, finance & accounting, human resources, and back-office functions. This aims to improve efficiency and reduce costs.",
+        "key_skills": [
+          "Process Analysis",
+          "Customer Service",
+          "Communication Skills",
+          "Problem Solving",
+          "Domain Knowledge (Finance, HR)"
+        ],
+        "career_paths": [
+          "Business Process Associate",
+          "Team Leader (BPM)",
+          "Quality Assurance Analyst (BPM)",
+          "Operations Manager",
+          "Process Improvement Specialist"
+        ]
+      },
+      {
+        "cluster_name": "IT Project & Product Management",
+        "description": "Oversees the planning, execution, and delivery of IT projects and software products, ensuring they meet objectives, timelines, and budget constraints. This involves coordinating teams and managing stakeholders.",
+        "key_skills": [
+          "Project Management Methodologies (Agile, Scrum)",
+          "Stakeholder Management",
+          "Risk Management",
+          "Product Roadmapping",
+          "Leadership"
+        ],
+        "career_paths": [
+          "Project Manager",
+          "Product Owner",
+          "Scrum Master",
+          "Business Analyst",
+          "Technical Lead"
+        ]
+      }
+    ],
+    "industry_trends": [
+      {
+        "topic": "Artificial Intelligence & Machine Learning Adoption",
+        "description": "Sri Lankan companies are increasingly integrating AI and ML into products and services, driving demand for specialized skills in these areas. This includes automation, predictive analytics, and enhanced customer experiences."
+      },
+      {
+        "topic": "Cloud Computing Expansion",
+        "description": "There's a growing shift towards cloud-based solutions (AWS, Azure, GCP) for scalability, cost-efficiency, and remote accessibility across various industries. This requires expertise in cloud architecture and management."
+      },
+      {
+        "topic": "Digital Transformation Initiatives",
+        "description": "Businesses across all sectors are undertaking digital transformation, leading to increased demand for IT services, software development, and digital strategy consulting. This aims to modernize operations and enhance customer engagement."
+      },
+      {
+        "topic": "Cybersecurity Importance",
+        "description": "With rising cyber threats, robust cybersecurity measures and skilled professionals are critical to protect data and infrastructure, making it a high-priority area for investment. This includes compliance with data protection laws."
+      },
+      {
+        "topic": "Remote & Hybrid Work Models",
+        "description": "The IT & BPM industry has largely embraced remote and hybrid work, offering flexibility but also requiring strong collaboration tools and secure remote access solutions. This impacts work culture and talent acquisition."
+      }
+    ],
+    "challenges": [
+      {
+        "topic": "Talent Shortage & Skill Gap",
+        "description": "A persistent challenge is the shortage of highly skilled professionals, especially in emerging technologies like AI, cybersecurity, and cloud computing, impacting growth and innovation. Bridging this gap requires continuous education and industry-academia collaboration."
+      },
+      {
+        "topic": "Global Competition",
+        "description": "Sri Lankan IT & BPM firms face intense competition from established global players and other emerging markets, necessitating continuous innovation and competitive pricing. Maintaining a strong value proposition is crucial."
+      },
+      {
+        "topic": "Economic Instability",
+        "description": "Macroeconomic challenges, including currency fluctuations and inflation, can impact operational costs, investment decisions, and the ability to attract and retain top talent. This requires strategic financial planning."
+      },
+      {
+        "topic": "Infrastructure Limitations",
+        "description": "While improving, reliable high-speed internet access and consistent power supply in some regions can still pose challenges for seamless operations, particularly for remote workforces. Investment in robust infrastructure is ongoing."
+      }
+    ],
+    "major_employers": [
+      "WSO2",
+      "Virtusa",
+      "LSEG Technology",
+      "Sysco LABS",
+      "Zone24x7",
+      "HCLTech",
+      "MillenniumIT ESP",
+      "Dialog Axiata PLC"
+    ],
+    "salary_expectations": [
+      {
+        "role": "Junior Software Engineer",
+        "salary_range": "LKR 60,000 - 120,000 per month"
+      },
+      {
+        "role": "Data Analyst",
+        "salary_range": "LKR 70,000 - 130,000 per month"
+      },
+      {
+        "role": "Business Process Associate",
+        "salary_range": "LKR 40,000 - 70,000 per month"
+      },
+      {
+        "role": "QA Engineer",
+        "salary_range": "LKR 60,000 - 110,000 per month"
+      },
+      {
+        "role": "IT Support Engineer",
+        "salary_range": "LKR 50,000 - 90,000 per month"
+      }
+    ],
+    "work_environment": [
+      {
+        "title": "Collaborative & Dynamic",
+        "description": "The industry fosters teamwork and rapid problem-solving, with projects often involving cross-functional teams and agile methodologies. This environment encourages continuous learning and adaptation."
+      },
+      {
+        "title": "Innovation-Driven Culture",
+        "description": "Companies often encourage creativity, experimentation, and the adoption of new technologies to develop cutting-edge solutions and stay competitive. This leads to a stimulating and evolving workplace."
+      },
+      {
+        "title": "Remote & Hybrid Models",
+        "description": "Many roles offer flexibility with remote or hybrid work arrangements, allowing employees to balance work and personal life while maintaining productivity. This requires self-discipline and effective communication."
+      },
+      {
+        "title": "Professional Development Focus",
+        "description": "Employers frequently invest in training, certifications, and upskilling programs to ensure their workforce remains proficient in the latest technologies and industry best practices. This supports career growth."
+      }
+    ],
+    "industry_regulations_and_policies": [
+      {
+        "title": "ICT Agency of Sri Lanka (ICTA)",
+        "description": "ICTA is the apex body for ICT in Sri Lanka, responsible for formulating policies, driving digital transformation, and facilitating the growth of the IT industry. It plays a key role in national digital initiatives."
+      },
+      {
+        "title": "Personal Data Protection Act (PDPA)",
+        "description": "Enacted in 2022, the PDPA governs the processing of personal data in Sri Lanka, ensuring data privacy and security, which is crucial for IT and BPM companies handling sensitive information. Compliance is mandatory for businesses."
+      },
+      {
+        "title": "Export Development Board (EDB)",
+        "description": "The EDB promotes and facilitates the export of IT and BPM services from Sri Lanka, offering support, market access programs, and incentives to boost the industry's international competitiveness. It helps companies reach global markets."
+      },
+      {
+        "title": "Ministry of Technology",
+        "description": "This ministry is responsible for the overall policy direction, strategic planning, and development of the technology sector in Sri Lanka, including IT and digital infrastructure. It aims to foster a knowledge-based economy."
+      }
+    ]
+  },
+  {
+    "industry": "manufacturing",
+    "industry_name": "Manufacturing & Industrial",
+    "overview": {
+      "description": "The Manufacturing & Industrial sector in Sri Lanka encompasses a wide range of activities from raw material processing to finished goods production, including textiles, food & beverages, rubber, light engineering, and electronics.",
+      "importance": "It is a significant contributor to Sri Lanka's GDP, a major source of export earnings, and provides substantial employment opportunities across various skill levels, driving economic growth and stability."
+    },
+    "conclusion": {
+      "summary": "The Manufacturing & Industrial sector in Sri Lanka offers diverse and stable career opportunities, with a growing emphasis on technology, sustainability, and value addition, making it a promising field for skilled and adaptable individuals."
+    },
+    "career_clusters": [
+      {
+        "cluster_name": "Textile & Apparel Production",
+        "description": "This cluster focuses on the design, manufacturing, and export of clothing and textile products, from fabric production to garment finishing, catering to global markets.",
+        "key_skills": [
+          "Textile technology",
+          "Fashion design",
+          "Quality control",
+          "Production management",
+          "Supply chain logistics"
+        ],
+        "career_paths": [
+          "Garment Technologist",
+          "Production Manager",
+          "Quality Assurance Executive",
+          "Merchandiser",
+          "Textile Engineer"
+        ]
+      },
+      {
+        "cluster_name": "Food & Beverage Processing",
+        "description": "This area involves the transformation of agricultural produce into consumable food and beverage products, ensuring safety, quality, and efficient production for local and international consumption.",
+        "key_skills": [
+          "Food science",
+          "Quality assurance",
+          "Hygiene standards",
+          "Process engineering",
+          "Supply chain management"
+        ],
+        "career_paths": [
+          "Food Technologist",
+          "Production Supervisor",
+          "Quality Control Officer",
+          "Research & Development Scientist",
+          "Packaging Engineer"
+        ]
+      },
+      {
+        "cluster_name": "Rubber & Plastics Manufacturing",
+        "description": "Specializing in processing natural rubber and various plastics, this cluster produces a diverse range of products, including tires, industrial components, and consumer goods for local and export markets.",
+        "key_skills": [
+          "Polymer science",
+          "Materials engineering",
+          "Process optimization",
+          "Product design",
+          "Quality control"
+        ],
+        "career_paths": [
+          "Rubber Technologist",
+          "Plastics Engineer",
+          "Process Engineer",
+          "Product Development Executive",
+          "Production Planner"
+        ]
+      },
+      {
+        "cluster_name": "Light Engineering & Fabrication",
+        "description": "This cluster covers the design, manufacturing, and assembly of metal products, machinery components, and industrial equipment for various sectors, supporting infrastructure and other industries.",
+        "key_skills": [
+          "Mechanical engineering",
+          "CAD/CAM",
+          "Welding",
+          "Precision machining",
+          "Project management"
+        ],
+        "career_paths": [
+          "Mechanical Engineer",
+          "Production Engineer",
+          "CAD Designer",
+          "Welder/Fabricator",
+          "Maintenance Technician"
+        ]
+      },
+      {
+        "cluster_name": "Electronics & Electrical Assembly",
+        "description": "This area focuses on the assembly, testing, and manufacturing of electronic components, electrical appliances, and related industrial equipment, contributing to technological advancement.",
+        "key_skills": [
+          "Electronics engineering",
+          "Circuit design",
+          "Quality assurance",
+          "Assembly techniques",
+          "Troubleshooting"
+        ],
+        "career_paths": [
+          "Electronics Engineer",
+          "Electrical Technician",
+          "Quality Assurance Engineer",
+          "Production Assembler",
+          "Test Engineer"
+        ]
+      }
+    ],
+    "industry_trends": [
+      {
+        "topic": "Automation & Digitalization",
+        "description": "The industry is increasingly adopting robotics, AI, and IoT for enhanced efficiency, precision, and data-driven decision-making in manufacturing processes to stay competitive."
+      },
+      {
+        "topic": "Sustainability & Green Manufacturing",
+        "description": "There is a growing focus on eco-friendly production methods, waste reduction, energy efficiency, and sustainable sourcing to meet global environmental standards and consumer demand."
+      },
+      {
+        "topic": "Export-Oriented Growth",
+        "description": "Continued emphasis on expanding export markets for value-added products, leveraging Sri Lanka's strategic location and trade agreements to boost foreign exchange earnings."
+      },
+      {
+        "topic": "Diversification of Products",
+        "description": "The sector is shifting from traditional manufacturing to higher-value, specialized products and components to cater to niche global demands and increase profitability."
+      }
+    ],
+    "challenges": [
+      {
+        "topic": "Raw Material Sourcing",
+        "description": "Reliance on imported raw materials makes the industry vulnerable to global price fluctuations and supply chain disruptions, impacting production costs and schedules."
+      },
+      {
+        "topic": "Skilled Labor Shortage",
+        "description": "A significant challenge in finding and retaining skilled workers, particularly in technical and specialized roles, impacts productivity, innovation, and overall industry growth."
+      },
+      {
+        "topic": "Global Competition",
+        "description": "Intense competition from other manufacturing hubs requires continuous innovation, cost-efficiency, and quality improvements to remain competitive in international markets."
+      },
+      {
+        "topic": "Energy Costs",
+        "description": "High and fluctuating energy costs in Sri Lanka pose a significant challenge to manufacturing profitability and operational sustainability, necessitating energy-efficient solutions."
+      }
+    ],
+    "major_employers": [
+      "Brandix",
+      "MAS Holdings",
+      "Hayleys PLC",
+      "Diageo (Distilleries Company of Sri Lanka PLC)",
+      "Ceylon Biscuits Limited (CBL)",
+      "Loadstar (Camso Loadstar)",
+      "DSI Samson Group",
+      "ACL Cables PLC"
+    ],
+    "salary_expectations": [
+      {
+        "role": "Entry-level Production Assistant",
+        "salary_range": "LKR 30,000 - 50,000 per month"
+      },
+      {
+        "role": "Junior Engineer (Mechanical/Industrial)",
+        "salary_range": "LKR 50,000 - 80,000 per month"
+      },
+      {
+        "role": "Quality Control Inspector",
+        "salary_range": "LKR 40,000 - 65,000 per month"
+      },
+      {
+        "role": "Supply Chain Executive",
+        "salary_range": "LKR 60,000 - 90,000 per month"
+      },
+      {
+        "role": "Production Supervisor",
+        "salary_range": "LKR 70,000 - 120,000 per month"
+      }
+    ],
+    "work_environment": [
+      {
+        "title": "Factory Floors",
+        "description": "These are dynamic and often fast-paced environments, requiring adherence to strict safety protocols and involving hands-on operation of machinery and assembly lines."
+      },
+      {
+        "title": "Research & Development Labs",
+        "description": "Controlled environments focused on innovation, product testing, and process improvement, often requiring specialized equipment, analytical skills, and meticulous attention to detail."
+      },
+      {
+        "title": "Office & Administrative",
+        "description": "Corporate settings for roles in management, marketing, finance, human resources, and supply chain planning, providing essential support to manufacturing operations."
+      },
+      {
+        "title": "Warehouse & Logistics",
+        "description": "These spaces are dedicated to inventory management, raw material storage, and the efficient distribution of finished goods, involving coordination and operational efficiency."
+      }
+    ],
+    "industry_regulations_and_policies": [
+      {
+        "title": "Board of Investment (BOI) of Sri Lanka",
+        "description": "The BOI provides incentives and facilitates foreign and local investments in manufacturing, promoting export-oriented industries and contributing to economic growth."
+      },
+      {
+        "title": "Factories Ordinance No. 45 of 1942 (and amendments)",
+        "description": "This ordinance governs the health, safety, and welfare of workers in factories, ensuring safe working conditions and regulating employment practices across the industrial sector."
+      },
+      {
+        "title": "Sri Lanka Standards Institution (SLSI)",
+        "description": "The SLSI is responsible for developing and promoting national standards for products and processes, ensuring quality, safety, and reliability in manufactured goods for consumers."
+      },
+      {
+        "title": "Ministry of Industries",
+        "description": "This ministry formulates and implements national policies for industrial development, promoting local manufacturing, innovation, and competitiveness within Sri Lanka."
+      }
+    ]
+  },
+  {
+    "industry": "construction",
+    "industry_name": "Construction & Infrastructure",
+    "overview": {
+      "description": "The Construction & Infrastructure industry in Sri Lanka encompasses the planning, design, construction, and maintenance of buildings, roads, bridges, ports, airports, water supply systems, and other essential physical structures. It involves both public and private sector projects, ranging from residential and commercial developments to large-scale national infrastructure initiatives.",
+      "importance": "This industry is a significant contributor to Sri Lanka's Gross Domestic Product (GDP) and a major employer, providing direct and indirect livelihoods for a substantial portion of the workforce. It is crucial for national development, facilitating economic growth, improving connectivity, and enhancing the quality of life for citizens across the island."
+    },
+    "conclusion": {
+      "summary": "The Construction & Infrastructure industry in Sri Lanka offers a dynamic and impactful career path for students, with continuous growth potential and diverse opportunities. It allows individuals to contribute directly to the nation's development and shape its future landscape."
+    },
+    "career_clusters": [
+      {
+        "cluster_name": "Engineering & Design",
+        "description": "This cluster involves the conceptualization, technical design, and analytical planning of construction projects. Professionals apply scientific and mathematical principles to create safe, functional, and efficient structures and systems.",
+        "key_skills": [
+          "CAD software proficiency",
+          "Structural analysis",
+          "Problem-solving",
+          "Technical drawing",
+          "Material science"
+        ],
+        "career_paths": [
+          "Civil Engineer",
+          "Structural Engineer",
+          "Architect",
+          "Quantity Surveyor",
+          "Geotechnical Engineer"
+        ]
+      },
+      {
+        "cluster_name": "Project Management & Supervision",
+        "description": "Focused on overseeing the entire lifecycle of construction projects, from initiation to completion, ensuring they are delivered on time, within budget, and to specified quality standards. This involves coordinating resources, managing teams, and mitigating risks.",
+        "key_skills": [
+          "Leadership",
+          "Communication",
+          "Risk management",
+          "Scheduling",
+          "Contract administration"
+        ],
+        "career_paths": [
+          "Project Manager",
+          "Site Engineer",
+          "Construction Manager",
+          "Planning Engineer",
+          "Health & Safety Officer"
+        ]
+      },
+      {
+        "cluster_name": "Skilled Trades & Operations",
+        "description": "These roles involve the hands-on execution of construction tasks, requiring specialized technical knowledge and practical skills. They are fundamental to the physical building and assembly of structures and infrastructure components.",
+        "key_skills": [
+          "Technical proficiency",
+          "Safety awareness",
+          "Practical skills",
+          "Teamwork",
+          "Equipment operation"
+        ],
+        "career_paths": [
+          "Electrician",
+          "Plumber",
+          "Welder",
+          "Heavy Equipment Operator",
+          "Surveyor"
+        ]
+      },
+      {
+        "cluster_name": "Urban Planning & Development",
+        "description": "This cluster focuses on the strategic planning, development, and management of urban and regional spaces, ensuring sustainable growth and efficient resource utilization. It considers social, economic, and environmental factors in land use and infrastructure development.",
+        "key_skills": [
+          "Spatial analysis",
+          "Policy development",
+          "Environmental assessment",
+          "Community engagement",
+          "GIS mapping"
+        ],
+        "career_paths": [
+          "Urban Planner",
+          "Environmental Engineer",
+          "GIS Specialist",
+          "Land Surveyor",
+          "Development Officer"
+        ]
+      },
+      {
+        "cluster_name": "Business & Administration",
+        "description": "This cluster provides essential support functions for construction companies, covering financial management, legal compliance, human resources, and procurement. These roles ensure the smooth and efficient operation of construction businesses.",
+        "key_skills": [
+          "Financial management",
+          "Contract law",
+          "Human resources",
+          "Procurement",
+          "Administrative support"
+        ],
+        "career_paths": [
+          "Contract Administrator",
+          "Procurement Officer",
+          "HR Manager",
+          "Accountant",
+          "Legal Counsel"
+        ]
+      }
+    ],
+    "industry_trends": [
+      {
+        "topic": "Green Building & Sustainability",
+        "description": "Increasing adoption of sustainable construction practices, eco-friendly materials, and energy-efficient designs to minimize environmental impact, driven by global commitments and local awareness."
+      },
+      {
+        "topic": "Digital Transformation",
+        "description": "Growing use of Building Information Modeling (BIM), drones for site monitoring, and other digital technologies to enhance project planning, execution, and management efficiency across Sri Lankan projects."
+      },
+      {
+        "topic": "Smart City Development",
+        "description": "Focus on integrating technology into urban infrastructure, such as smart transportation systems and intelligent buildings, particularly in developing areas like the Port City Colombo."
+      },
+      {
+        "topic": "Public-Private Partnerships (PPPs)",
+        "description": "Increased reliance on PPP models for funding and executing large-scale infrastructure projects, leveraging private sector expertise and capital for national development."
+      },
+      {
+        "topic": "Focus on Renewable Energy Infrastructure",
+        "description": "Significant investment and development in renewable energy projects, including solar and wind farms, to diversify Sri Lanka's energy mix and reduce reliance on fossil fuels."
+      }
+    ],
+    "challenges": [
+      {
+        "topic": "Skilled Labour Shortage",
+        "description": "A persistent challenge in Sri Lanka is the scarcity of adequately trained and skilled workers, particularly in specialized trades, impacting project timelines and quality."
+      },
+      {
+        "topic": "Material Price Volatility",
+        "description": "Fluctuations in the cost of construction materials, often due to import dependencies and global market changes, can significantly affect project budgets and profitability."
+      },
+      {
+        "topic": "Regulatory Hurdles & Bureaucracy",
+        "description": "Navigating complex and sometimes slow approval processes from various government bodies can cause delays and increase administrative costs for projects."
+      },
+      {
+        "topic": "Access to Project Financing",
+        "description": "Securing adequate and affordable financing for large-scale infrastructure and construction projects remains a challenge, particularly for local contractors and developers."
+      }
+    ],
+    "major_employers": [
+      "Access Engineering PLC",
+      "Magna Construction (Pvt) Ltd",
+      "Sierra Construction (Pvt) Ltd",
+      "Sanken Construction (Pvt) Ltd",
+      "International Construction Consortium (ICC) (Pvt) Ltd",
+      "Walkers CML (Pvt) Ltd",
+      "McLarens Group",
+      "State Development & Construction Corporation (SD&CC)"
+    ],
+    "salary_expectations": [
+      {
+        "role": "Entry-level Civil Engineer",
+        "salary_range": "LKR 45,000 - 75,000 per month"
+      },
+      {
+        "role": "Experienced Project Manager",
+        "salary_range": "LKR 150,000 - 350,000 per month"
+      },
+      {
+        "role": "Quantity Surveyor (Junior)",
+        "salary_range": "LKR 40,000 - 65,000 per month"
+      },
+      {
+        "role": "Skilled Electrician",
+        "salary_range": "LKR 35,000 - 60,000 per month"
+      },
+      {
+        "role": "Architect (Entry-level)",
+        "salary_range": "LKR 50,000 - 80,000 per month"
+      }
+    ],
+    "work_environment": [
+      {
+        "title": "On-site Construction",
+        "description": "Involves working outdoors at construction sites, often requiring physical activity, adherence to strict safety protocols, and collaboration with diverse teams. Hours can be irregular, especially during critical project phases."
+      },
+      {
+        "title": "Office-based Design & Planning",
+        "description": "Primarily involves working in an office setting, utilizing computer-aided design (CAD) software, conducting analyses, and collaborating with clients and project teams. This environment is more structured and less physically demanding."
+      },
+      {
+        "title": "Government Agencies",
+        "description": "Working within government bodies involves contributing to policy development, regulatory oversight, and the management of public sector infrastructure projects. This typically offers stable working hours and a focus on public service."
+      },
+      {
+        "title": "Consultancy Firms",
+        "description": "Professionals in consultancy firms offer specialized expertise in design, project management, environmental assessment, or quantity surveying to various clients. This environment often involves diverse projects and client interactions."
+      }
+    ],
+    "industry_regulations_and_policies": [
+      {
+        "title": "Urban Development Authority (UDA) Law",
+        "description": "Governs urban planning, land use, and development control across designated urban areas in Sri Lanka, ensuring planned and sustainable growth."
+      },
+      {
+        "title": "Construction Industry Development Authority (CIDA) Act",
+        "description": "Establishes CIDA to regulate, promote, and develop the construction industry, including contractor registration, training, and setting industry standards."
+      },
+      {
+        "title": "Environmental Protection Act (administered by CEA)",
+        "description": "Mandates environmental impact assessments (EIAs) and environmental protection licenses (EPLs) for certain development projects, ensuring environmental sustainability."
+      },
+      {
+        "title": "National Building Code",
+        "description": "Provides comprehensive guidelines and standards for building design, construction, and safety, ensuring structural integrity and public welfare."
+      }
+    ]
+  }
+]
