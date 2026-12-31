@@ -1,6 +1,6 @@
 # Destinova Backend
 
-The API behind [Destinova](https://www.destinova.live), an AI career guidance platform for Sri Lankan students. It turns a student's background and answers into personalised higher education and career recommendations, and serves industry, career cluster and career information.
+The API behind [Destinova](https://destinova.chamathkaushalya.com), an AI career guidance platform for Sri Lankan students. It turns a student's background and answers into personalised higher education and career recommendations, and serves industry, career cluster and career information.
 
 ## Tech stack
 
@@ -68,7 +68,7 @@ Routes that call the AI are limited to 20 requests per 15 minutes per IP; other 
    | `MONGO_URI`          | yes      | MongoDB connection string                    |
    | `AI_GATEWAY_API_KEY` | yes      | Vercel AI Gateway API key                    |
    | `AI_MODEL`           | no       | Gateway model ID (default `google/gemini-2.5-flash`) |
-   | `CORS_ORIGINS`       | no       | Comma-separated allowed origins              |
+   | `CORS_ORIGINS`       | no       | Comma-separated allowed origins (default: the Destinova frontend and localhost:5173) |
 3. Start the server:
    ```bash
    npm run dev    # with auto-reload
@@ -101,4 +101,4 @@ MIT
 ## Contact
 
 - **Email**: chamathkausshalyack@gmail.com
-- **Website**: [Destinova](https://www.destinova.live)
+- **Website**: [Destinova](https://destinova.chamathkaushalya.com)
