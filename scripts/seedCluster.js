@@ -1,11 +1,10 @@
+// Seeds one career cluster. Usage: npm run seed:cluster
+// Uses MONGO_URI from .env, or a local MongoDB if it is not set.
 const mongoose = require('mongoose');
-const Cluster = require('../Models/clusterModel'); // Import the Industry schema
+const config = require('../Util/config');
+const Cluster = require('../Models/clusterModel');
 
-// MongoDB Connection
-mongoose.connect('mongodb://127.0.0.1:27017/destinova', {
-  useNewUrlParser: true,
-  useUnifiedTopology: true
-})
+mongoose.connect(config.mongoUri || 'mongodb://127.0.0.1:27017/destinova')
   .then(() => {
     console.log('MongoDB Connected');
 

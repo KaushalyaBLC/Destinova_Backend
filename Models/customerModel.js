@@ -1,33 +1,17 @@
 const mongoose = require("mongoose");
 
-const customerSchema = new mongoose.Schema({
-  name: {
-    type: String,
+const customerSchema = new mongoose.Schema(
+  {
+    name: { type: String, trim: true },
+    email: { type: String, required: true, lowercase: true, trim: true },
+    telNo: { type: String, required: true, unique: true, trim: true },
+    bDay: { type: Date },
+    education: { type: String },
+    ip: { type: String },
   },
-  email: {
-    type: String,
-    required: true,
-    lowercase: true,
-  },
-  telNo: {
-    type: String,
-    required: true,
-  },
-  bDay: {
-    type: Date,
-  },
-  education: {
-    type: String,
-  },
-  ip: {
-    type: String,
-  },
-  createdAt: {
-    type: Date,
-    default: Date.now,
-  },
-});
+  { timestamps: true } // adds createdAt and updatedAt
+);
 
-const User = mongoose.model("Customers", customerSchema);
+const Customer = mongoose.model("Customers", customerSchema);
 
-module.exports = User;
+module.exports = Customer;

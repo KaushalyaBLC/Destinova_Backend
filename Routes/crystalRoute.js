@@ -1,21 +1,18 @@
 const express = require("express");
 const router = express.Router();
 
-// Import the controller
-const { getIndustry, getCluster, getCareerData} = require('../Controllers/crystalController');
-const { get } = require("mongoose");
+const { getIndustry, getCluster, getCareerData } = require("../Controllers/crystalController");
+const validate = require("../Middleware/validate");
+const requireDB = require("../Middleware/requireDB");
+const { aiLimiter } = require("../Middleware/rateLimits");
+const {
+  industryParamsSchema,
+  clusterParamsSchema,
+  careerParamsSchema,
+} = require("../Validation/schemas");
 
-// Routes
-router.get("/industry/:industry_name", (req, res) => {
-    getIndustry(req, res);
-  });
+router.get("/industry/:industry_name", validate(industryParamsSchema, "params"), requireDB, getIndustry);
+router.get("/cluster/:cluster_name", validate(clusterParamsSchema, "params"), requireDB, getCluster);
+router.get("/career/:career", aiLimiter, validate(careerParamsSchema, "params"), getCareerData);
 
-router.get("/cluster/:cluster_name", (req, res) => {
-    getCluster(req, res);
-  });
-
-  router.get("/career/:career", (req, res) => {
-    getCareerData(req, res);
-  });
-// Export the router
 module.exports = router;

@@ -1,109 +1,104 @@
 # Destinova Backend
 
-Welcome to the **Destinova Backend** repository! This project powers the backend services for the [Destinova platform](https://www.destinova.live), an AI-driven career guidance tool designed to provide personalized career and educational insights based on users' backgrounds and interests.
+The API behind [Destinova](https://www.destinova.live), an AI career guidance platform for Sri Lankan students. It turns a student's background and answers into personalised higher education and career recommendations, and serves industry, career cluster and career information.
 
----
+## Tech stack
 
-## Key Features
+| Area          | Technology                                  |
+| ------------- | ------------------------------------------- |
+| Runtime       | Node.js 20+, Express 5                      |
+| Database      | MongoDB (Mongoose)                          |
+| AI            | Vercel AI Gateway (default model: Gemini 2.5 Flash) |
+| Validation    | zod                                         |
+| Security      | helmet, CORS allow-list, express-rate-limit |
+| Hosting       | Vercel                                      |
+| Quality       | ESLint, Node test runner, GitHub Actions CI |
 
-- **AI-Powered Career Guidance**  
-  Uses **Google Generative AI** to provide personalized career and educational recommendations.
+## Project structure
 
-- **Dynamic Data Management**  
-  MongoDB integration for storing user data, career clusters, and industry-specific insights.
-
-- **RESTful API**  
-  Well-structured endpoints for seamless communication with the frontend.
-
-- **Scalable Deployment**  
-  Configured for deployment on **Fly.io** with Docker support.
-
----
-
-## Tech Stack
-
-| Category            | Technology            |
-|---------------------|-----------------------|
-| Backend Framework   | Node.js + Express.js  |
-| Database            | MongoDB               |
-| AI Integration      | Google Generative AI  |
-| Deployment          | Fly.io + Docker       |
-| Environment Config  | dotenv                |
-
----
-
-## Project Structure
-
-```bash
-Destinova_Backend/
-├── Controllers/         # API controllers for handling requests
-├── Models/              # Mongoose schemas for MongoDB
-├── Routes/              # API route definitions
-├── Services/            # Core business logic and AI integrations
-├── Util/                # Utility functions (e.g., database connection)
-├── .github/workflows/   # CI/CD workflows for Fly.io deployment
-├── Dockerfile           # Docker configuration for containerization
-├── fly.toml             # Fly.io deployment configuration
-└── index.js             # Entry point for the application
+```text
+Controllers/   Request handlers (HTTP in, HTTP out)
+Middleware/    Validation, rate limits, database check, error handling
+Models/        Mongoose schemas
+Routes/        Route definitions
+Services/      AI client, prompt builders, database logic
+Util/          Config, database connection, error type
+Validation/    Request schemas (zod)
+scripts/       One-off scripts (database seeding)
+tests/         API tests
+index.js       App entry point (exported for Vercel, listens when run directly)
 ```
 
-## API Endpoints
-**Nova Route (/nova)**
-- POST /nova: Processes user data, generates AI-driven career guidance, and saves data to the database.
+## API
 
-**Crystal Route (/crystal)**
-- GET /industry/:industry_name: Fetches industry details by name.
-- GET /cluster/:cluster_name: Retrieves cluster details by name.
-- GET /career/:career_name: Provides career-specific insights using AI.
+All errors use one format: `{ "error": { "code": "...", "message": "...", "details": [...] } }`.
 
-## Setup and Installation
+| Method | Path                               | Description                                             |
+| ------ | ---------------------------------- | ------------------------------------------------------- |
+| GET    | `/health`                          | Service and database status                             |
+| POST   | `/nova`                            | Generates career guidance from the student's form data and saves the submission |
+| GET    | `/crystal/industry/:industry_name` | Industry details (case-insensitive)                     |
+| GET    | `/crystal/cluster/:cluster_name`   | Career cluster details                                  |
+| GET    | `/crystal/career/:career`          | AI-generated information about a career                 |
 
-### Prerequisites
+`POST /nova` body:
 
-- Node.js (v18.16.0 or higher)
-- MongoDB
-- Fly.io account (for deployment)
+```json
+{
+  "personalData": { "name": "", "email": "", "telNo": "", "bday": "YYYY-MM-DD", "education": "preol | ol | preal | al | degree" },
+  "educationDetails": { "ol": { "subject1": { "subject": "", "grade": "" } }, "al": {}, "preal": "", "degree": "" },
+  "answers": { "answer1": "", "...": "", "answer15": "" }
+}
+```
 
-### Steps
+Routes that call the AI are limited to 20 requests per 15 minutes per IP; other routes to 300.
 
-1. **Clone the repository:**
+## Local setup
 
+1. Install dependencies:
    ```bash
-   git clone https://github.com/KaushalyaBLC/destinova-backend.git
-   ```
-2. **Install dependencies:**
-    ```bash
    npm install
    ```
-3. **Set up environment variables:**
-   Create a .env file in the root directory and add the following:
-    ```bash
-   MONGODB_URI=your_mongodb_connection_string
-   GOOGLE_AI_API_KEY=your_google_ai_api_key
+2. Create `.env` from the template and fill in the values:
+   ```bash
+   cp .env.example .env
    ```
-4. **Start the server:**
-    ```bash
-   npm start
+   | Variable             | Required | Description                                  |
+   | -------------------- | -------- | -------------------------------------------- |
+   | `MONGO_URI`          | yes      | MongoDB connection string                    |
+   | `AI_GATEWAY_API_KEY` | yes      | Vercel AI Gateway API key                    |
+   | `AI_MODEL`           | no       | Gateway model ID (default `google/gemini-2.5-flash`) |
+   | `CORS_ORIGINS`       | no       | Comma-separated allowed origins              |
+3. Start the server:
+   ```bash
+   npm run dev    # with auto-reload
+   npm start      # plain
    ```
-   Access the server at http://localhost:3000.
+   The API runs at http://localhost:3000.
 
-## Contributing
+## Scripts
 
-We welcome contributions! Please follow these steps:
+| Command                | Purpose                  |
+| ---------------------- | ------------------------ |
+| `npm test`             | Run the API tests        |
+| `npm run lint`         | Lint the code            |
+| `npm run seed:cluster` | Seed a sample career cluster |
 
-1. Fork the repository.
-2. Create a new branch.
-3. Commit your changes.
-4. Push to your branch.
-5. Open a pull request.
+## Deployment (Vercel)
+
+Vercel detects the Express app from `index.js`; no `vercel.json` is needed.
+
+1. Import the GitHub repository in Vercel.
+2. Add `MONGO_URI` and `AI_GATEWAY_API_KEY` under Project Settings → Environment Variables.
+3. In MongoDB Atlas → Network Access, allow `0.0.0.0/0` (Vercel has no fixed IPs).
+
+Every push to `main` deploys to production; pull requests get preview deployments. GitHub Actions runs lint and tests on every push and pull request.
 
 ## License
 
-This project is licensed under the MIT License.
+MIT
 
 ## Contact
 
-For any inquiries or support, please contact:
-
-- **Email**: chamathkausshalyack@gmail.com  
+- **Email**: chamathkausshalyack@gmail.com
 - **Website**: [Destinova](https://www.destinova.live)

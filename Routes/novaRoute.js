@@ -1,13 +1,11 @@
 const express = require("express");
 const router = express.Router();
 
-// Import the controller
-const novaController = require('../Controllers/novaController');
+const novaController = require("../Controllers/novaController");
+const validate = require("../Middleware/validate");
+const { aiLimiter } = require("../Middleware/rateLimits");
+const { novaRequestSchema } = require("../Validation/schemas");
 
-// Routes
-router.post("/", (req, res) => {
-    novaController(req, res);
-  });
+router.post("/", aiLimiter, validate(novaRequestSchema), novaController);
 
-// Export the router
 module.exports = router;

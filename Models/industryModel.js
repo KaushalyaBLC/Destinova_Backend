@@ -34,7 +34,7 @@ const RegulationPolicySchema = new mongoose.Schema({
 
 const IndustrySchema = new mongoose.Schema({
     industry_name: { type: String, required: true },
-    industry:{type: String, required: true, lowercase: true},
+    industry: { type: String, required: true, lowercase: true, index: true },
     overview: {
         description: String,
         importance: String

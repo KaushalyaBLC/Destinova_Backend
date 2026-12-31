@@ -1,18 +1,35 @@
-require("dotenv").config();
 const mongoose = require("mongoose");
+const config = require("./config");
 
-const connectDB = async () => {
-  try {
-    await mongoose.connect(process.env.MONGO_URI, {
-      useNewUrlParser: true,
-      useUnifiedTopology: true,
-    });
+// Reject query filters that contain MongoDB operators such as $ne or $gt
+// coming from user input (NoSQL injection protection).
+mongoose.set("sanitizeFilter", true);
 
-    console.log("MongoDB Connected Successfully");
-  } catch (error) {
-    console.error("MongoDB Connection Failed:", error);
-    process.exit(1); // Exit process with failure
+// Cache the connection so it is opened once per server instance.
+// On Vercel a warm function instance reuses it between requests.
+let connectionPromise = null;
+
+const connectDB = () => {
+  if (mongoose.connection.readyState === 1) return Promise.resolve(mongoose);
+
+  if (!connectionPromise) {
+    if (!config.mongoUri) {
+      return Promise.reject(new Error("MONGO_URI is not set"));
+    }
+    connectionPromise = mongoose
+      .connect(config.mongoUri, { serverSelectionTimeoutMS: 10000 })
+      .then((connection) => {
+        console.log("MongoDB connected");
+        return connection;
+      })
+      .catch((error) => {
+        connectionPromise = null; // allow a retry on the next request
+        throw error;
+      });
   }
+  return connectionPromise;
 };
 
-module.exports = connectDB;
+const disconnectDB = () => mongoose.disconnect();
+
+module.exports = { connectDB, disconnectDB };

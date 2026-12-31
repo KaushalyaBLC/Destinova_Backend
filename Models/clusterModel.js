@@ -3,7 +3,7 @@ const { Schema } = mongoose;
 
 // Define the CareerCluster schema
 const careerClusterSchema = new Schema({
-  name: { type: String, required: true },
+  name: { type: String, required: true, index: true },
   industry: { type: String, required: true },
   definition: { type: String, required: true },
   key_areas: [
