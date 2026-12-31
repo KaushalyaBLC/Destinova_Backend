@@ -2,7 +2,7 @@ require("dotenv").config();
 
 // All environment configuration lives here, read once at startup.
 const DEFAULT_CORS_ORIGINS = [
-  "https://destinova.chamathkaushalya.com",
+  "https://destinova.project.chamathkaushalya.com",
   "https://destinova-frontend.vercel.app",
   "http://localhost:5173",
 ];

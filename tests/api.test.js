@@ -190,8 +190,8 @@ test("unknown routes return 404 JSON", async () => {
 });
 
 test("CORS allows the Destinova frontend only", async () => {
-  const allowed = await fetch(`${baseUrl}/`, { headers: { Origin: "https://destinova.chamathkaushalya.com" } });
-  assert.equal(allowed.headers.get("access-control-allow-origin"), "https://destinova.chamathkaushalya.com");
+  const allowed = await fetch(`${baseUrl}/`, { headers: { Origin: "https://destinova.project.chamathkaushalya.com" } });
+  assert.equal(allowed.headers.get("access-control-allow-origin"), "https://destinova.project.chamathkaushalya.com");
   const blocked = await fetch(`${baseUrl}/`, { headers: { Origin: "https://evil.example" } });
   assert.equal(blocked.headers.get("access-control-allow-origin"), null);
 });
