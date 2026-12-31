@@ -2,6 +2,8 @@
 
 The API behind [Destinova](https://destinova.project.chamathkaushalya.com), an AI career guidance platform for Sri Lankan students. It turns a student's background and answers into personalised higher education and career recommendations, and serves industry, career cluster and career information.
 
+**Live:** https://destinova.project.chamathkaushalya.com · **Frontend:** https://github.com/KaushalyaBLC/Destinova_Frontend
+
 ## Tech stack
 
 | Area          | Technology                                  |
